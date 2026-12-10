@@ -1,0 +1,451 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Jost', Arial, sans-serif;
+    color: #333;
+    font-size: 14px;
+
+
+}
+
+a {
+    color: #333; text-decoration: none;
+}
+
+.container {
+    width: 970px;
+    margin: 0 auto;
+}
+
+.knopka {
+    display: inline-block;
+    background-color: #e8192c;
+    color: #fff;
+
+
+    font-weight: 500; font-size: 15px;
+    padding: 11px 23px;
+}
+
+.knopka:hover {
+    background-color: #c00f20;
+}
+
+.zagolovok {
+    text-align: center;  font-size: 34px;
+    font-weight: 700; margin-bottom: 70px;
+}
+
+
+.verh {
+    display: flex;
+    justify-content: space-between;
+   
+    align-items: center; height: 60px;
+    border-bottom: 1px solid #ccc;
+}
+
+.nazvanie {
+    color: #e8192c;
+    font-size: 11px; font-weight: 500;
+
+    line-height: 15px;
+}
+
+.verh-info {
+    font-size: 11px;
+}
+
+.verh-info img {
+    width: 16px;
+    vertical-align: middle;
+    margin: 0 12px 0 30px;
+}
+
+.verh .knopka {
+    font-size: 11px;
+    padding: 9px 16px;
+}
+
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 76px;
+}
+
+.menu img {
+    width: 46px;
+}
+
+.menu a {
+    font-size: 11px;
+    font-weight: 500;
+    margin-left: 15px;
+}
+
+.menu a:hover {
+    color: #e8192c;
+}
+
+
+.glavnaya {
+    height: 525px;
+    background: url(img/glavnaya.jpg) center / cover;
+    position: relative;
+}
+
+.glavnaya-text {
+    position: absolute;
+    left: 315px;  top: 92px;
+}
+
+.glavnaya h1 {
+    width: 440px;
+    background-color: rgba(70, 70, 70, 0.75);
+    color: #fff; font-size: 28px;
+
+    font-weight: 700;
+    line-height: 42px; text-transform: uppercase;
+    padding: 10px 22px;
+    margin-bottom: 38px;
+
+    
+}
+
+
+.strelka {
+    position: absolute;
+    top: 236px;
+    width: 52px;
+    height: 52px;
+    background-color: #e8192c;
+   
+    color: #fff;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    
+}
+.strelka.levo {
+    left: 113px;
+}
+
+.strelka.pravo {
+    right: 113px;
+}
+
+
+.o-shkole {
+    padding: 140px 0 100px;
+    position: relative;
+} 
+.o-shkole .container {
+    position: relative;
+}
+
+.ramka {
+    width: 478px;
+    margin-left: 80px;
+    border: 5px solid #e8192c;
+        padding: 55px 60px 45px 65px;
+    position: relative;
+}
+
+.ramka h2 {
+    position: absolute;
+    top: -22px;
+       left: 40px;
+    background-color: #fff;
+       padding: 0 22px;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.ramka p {
+     font-size: 13px;
+    line-height: 19px;
+    margin-bottom: 12px;
+}
+.bolshoy-logo {
+    position: absolute;
+    right: 0;
+    top: 20px;  width: 300px;
+}
+
+
+.kursy {
+    padding: 50px 0 80px;
+}
+
+.kursy .zagolovok {
+    margin-bottom: 30px;
+}
+
+.vkladki {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 75px;
+}
+
+.vkladka {
+    width: 240px;  text-align: center;
+    font-size: 16px;
+   
+    font-weight: 500;
+    line-height: 26px;
+}
+.vkladka.aktiv:hover{
+    color: #e8192c;
+}
+.vkladk:hover{
+    color:#e8192c
+}
+.vkladka.a :hover{
+    color: #e8192c;
+}
+.vkladka.b :hover{
+    color: #e8192c;
+}
+.metka {
+    display: inline-block;
+    background-color: #e8192c;
+    color: #fff;
+     font-size: 11px;
+    font-weight: 400;
+    line-height: 16px;
+      padding: 9px 16px;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 808px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+th:nth-child(1) {
+    width: 130px;
+}
+
+th:nth-child(2) {
+    width: 220px;
+}
+
+th {
+    background-color: #f4f4f4;
+    text-align: left;
+    font-weight: 500;
+    font-size: 13px;
+    padding: 10px 15px;
+}
+
+td {
+    vertical-align: top;
+    font-size: 12px;
+   
+    line-height: 18px;
+    padding: 30px 15px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+td p {
+    margin-bottom: 12px;
+}
+
+.cena {
+    background-color: #e8192c;
+    color: #fff;
+    font-weight: 500;
+    font-size: 13px;
+    padding: 3px 5px;
+}
+
+
+.ekzameny {
+    padding: 60px 0;
+}
+.ekzameny .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.ekzamen {
+    width: 230px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    
+}
+.ekzamen .knopka{
+    margin-top: auto;
+    align-self: center;
+}
+.ekzamen img {
+    width: 230px;
+    height: 150px;
+    object-fit: cover;
+}
+.ekzamen h3 {
+    font-size: 17px;
+       font-weight: 500;
+    line-height: 26px;
+    margin: 20px 0 15px;
+}
+
+.ekzamen ul {
+    text-align: left;
+    padding-left: 33px;
+  
+  
+    font-size: 11px;
+    line-height: 17px;
+    margin-bottom: 35px;
+}
+
+.ekzamen li {
+    margin-bottom: 10px;
+}
+
+.meropriyatiya {
+    padding: 60px 0 90px;
+}
+
+.meropriyatiya .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.meropr {
+    width: 312px;
+}
+
+.meropr img {
+    width: 312px;
+    height: 187px;
+    object-fit: cover;
+}
+
+.meropr-text {
+    padding: 20px 22px 0;
+}
+
+.meropr h3 {
+    font-size: 17px; font-weight: 500;
+    line-height: 26px;
+    margin-bottom: 12px;
+}
+
+.meropr p {
+    font-size: 11px;
+    line-height: 17px;
+    margin-bottom: 40px;
+}
+
+.novosti {
+    padding: 40px 0 90px;
+}
+
+.novosti .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.novost {
+    width: 230px;
+}
+
+.novost h3 {
+    font-size: 17px;
+    font-weight: 500;
+  
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+
+.novost p {
+     font-size: 11px;
+    line-height: 17px;
+    margin-bottom: 30px;
+    min-height: 102px;
+}
+
+.podval {
+    background-color: #f4f4f4;
+    padding: 50px 0 20px;
+}
+
+.podval-verh {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 50px;
+    border-bottom: 1px solid #ccc;
+}
+
+.podval .nazvanie {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.podval-kontakt {
+    font-size: 10px;
+    margin-bottom: 18px;
+}
+
+.podval-kontakt img {
+    width: 14px;
+    vertical-align: middle;
+    margin-right: 18px;
+}
+
+.podval-stolbec {
+    width: 180px;
+}
+
+.podval h4 {
+      font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.podval h4.vtoroy {
+    margin-top: 35px;
+}
+
+.podval-stolbec a {
+    display: block;
+     font-size: 10px;
+    line-height: 15px;
+    margin-bottom: 11px;
+}
+
+.podval-stolbec a:hover {
+    color: #e8192c;
+}
+
+.podval-niz {
+    display: flex; justify-content: space-between;
+      font-size: 10px;
+    color: #888;
+    padding-top: 18px;
+}  
+.usluga {
+    min-height: 1040px;
+}
+html { scroll-behavior: smooth; }
+body { animation: page-in .6s ease both; }
+@keyframes page-in { from { opacity: 0; } to { opacity: 1; } }
+.logo, .social img, .photo { transition: transform .3s ease, opacity .3s ease; }
+.logo:hover, .social a:hover img { transform: scale(1.08); }
+.photo { animation: photo-in .8s ease both; }
+@keyframes photo-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
